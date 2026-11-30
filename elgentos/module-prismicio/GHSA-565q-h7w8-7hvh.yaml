@@ -1,0 +1,8 @@
+title: 'Server-side request forgery through the preview token'
+link: 'https://github.com/elgentos/magento2-prismicio/security/advisories/GHSA-565q-h7w8-7hvh'
+cve: ~
+branches:
+    '4.2.x':
+        time: '2026-11-25 12:29:44'
+        versions: ['<4.2.1']
+reference: 'composer://elgentos/module-prismicio'
