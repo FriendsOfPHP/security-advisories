@@ -1,0 +1,14 @@
+title:     FileUpload filenames with client-controlled extensions can be used for XSS
+link:      https://github.com/filamentphp/filament/security/advisories/GHSA-q2ph-j76w-c7qx
+cve:       ~
+branches:
+    3.x:
+        time:     2026-10-05 12:29:57
+        versions: ['>=3.0.0', '<3.3.56']
+    4.x:
+        time:     2026-10-06 18:10:00
+        versions: ['>=4.0.0', '<4.15.0']
+    5.x:
+        time:     2026-10-06 18:10:32
+        versions: ['>=5.0.0', '<5.10.0']
+reference: composer://filament/forms
