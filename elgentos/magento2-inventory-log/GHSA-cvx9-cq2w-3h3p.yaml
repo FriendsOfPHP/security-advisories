@@ -1,5 +1,5 @@
 title: 'Missing ACL check on inventory log admin controllers'
-link: 'https://github.com/elgentos/magento2-inventory-log/commit/d2dfd1a2812116cc3ead78a4fe5b7e02a6ee7928'
+link: 'https://github.com/elgentos/magento2-inventory-log/security/advisories/GHSA-cvx9-cq2w-3h3p'
 cve: ~
 branches:
     '1.2.x':

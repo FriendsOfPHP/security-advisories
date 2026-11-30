@@ -1,5 +1,5 @@
 title: 'Server-side request forgery through the preview token'
-link: 'https://github.com/elgentos/magento2-prismicio/commit/1ed29838c4e5040c767a6205f0a2d859bef1650f'
+link: 'https://github.com/elgentos/magento2-prismicio/security/advisories/GHSA-565q-h7w8-7hvh'
 cve: ~
 branches:
     '4.2.x':
