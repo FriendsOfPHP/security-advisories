@@ -1,0 +1,14 @@
+title:     Tenant name tooltips can be used for XSS
+link:      https://github.com/filamentphp/filament/security/advisories/GHSA-9f9v-vm6w-3wx6
+cve:       ~
+branches:
+    3.x:
+        time:     2026-10-12 16:39:09
+        versions: ['>=3.0.0', '<3.3.57']
+    4.x:
+        time:     2026-10-13 22:48:36
+        versions: ['>=4.0.0', '<4.15.2']
+    5.x:
+        time:     2026-10-13 22:48:54
+        versions: ['>=5.0.0', '<5.10.2']
+reference: composer://filament/filament

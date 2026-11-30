@@ -1,0 +1,11 @@
+title:     Registered color palette shades can inject CSS into rendered components
+link:      https://github.com/filamentphp/filament/security/advisories/GHSA-fr8x-76r5-v8vj
+cve:       ~
+branches:
+    4.x:
+        time:     2026-11-28 21:45:05
+        versions: ['>=4.12.0', '<4.17.1']
+    5.x:
+        time:     2026-11-28 21:45:23
+        versions: ['>=5.7.0', '<5.12.1']
+reference: composer://filament/support

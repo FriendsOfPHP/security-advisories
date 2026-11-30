@@ -1,0 +1,11 @@
+title:     Existing resource pages may retain access to records after scope changes
+link:      https://github.com/filamentphp/filament/security/advisories/GHSA-6p72-cx74-63f5
+cve:       ~
+branches:
+    4.x:
+        time:     2026-10-06 18:10:00
+        versions: ['>=4.0.0', '<4.15.0']
+    5.x:
+        time:     2026-10-06 18:10:32
+        versions: ['>=5.0.0', '<5.10.0']
+reference: composer://filament/filament

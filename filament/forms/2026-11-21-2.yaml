@@ -1,0 +1,14 @@
+title:     Crafted repeated item keys can affect validation and disabled fields
+link:      https://github.com/filamentphp/filament/security/advisories/GHSA-p7xm-2qqv-j6pp
+cve:       ~
+branches:
+    3.x:
+        time:     2026-11-21 23:15:59
+        versions: ['>=3.0.0', '<3.3.58']
+    4.x:
+        time:     2026-11-21 23:20:13
+        versions: ['>=4.0.0', '<4.17.0']
+    5.x:
+        time:     2026-11-21 23:20:27
+        versions: ['>=5.0.0', '<5.12.0']
+reference: composer://filament/forms
