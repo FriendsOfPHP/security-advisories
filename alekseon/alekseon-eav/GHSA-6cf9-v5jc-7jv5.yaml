@@ -1,5 +1,5 @@
 title: 'Arbitrary file deletion through an unvalidated image attribute value'
-link: 'https://github.com/Alekseon/AlekseonEav/commit/ecf9ee1a7934d697b268f50cc340fe658863efd2'
+link: 'https://github.com/Alekseon/AlekseonEav/security/advisories/GHSA-6cf9-v5jc-7jv5'
 cve: ~
 branches:
     '101.2.x':
