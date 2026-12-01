@@ -1,0 +1,8 @@
+title:     Path traversal in install path lets packages be installed outside the project directory
+link:      https://github.com/neos/composer-plugin/security/advisories/GHSA-4jjf-35fc-hjhw
+cve:       ~
+branches:
+    2.x:
+        time:     2026-12-01 09:45:00
+        versions: ['<2.1.3']
+reference: composer://neos/composer-plugin
