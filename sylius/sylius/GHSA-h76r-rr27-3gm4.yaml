@@ -1,5 +1,6 @@
 title:     "Promotion and coupon usage limit bypass via race condition"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-h76r-rr27-3gm4
+ghsa: GHSA-h76r-rr27-3gm4
 branches:
     2.3.x:
         time:     2026-10-22 15:40:31

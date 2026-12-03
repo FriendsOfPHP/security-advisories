@@ -1,6 +1,7 @@
 title:     Mounted action authorization can be bypassed
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-qvqf-qc49-v7f8
 cve:       ~
+ghsa: GHSA-qvqf-qc49-v7f8
 branches:
     3.x:
         time:     2026-11-28 21:44:48

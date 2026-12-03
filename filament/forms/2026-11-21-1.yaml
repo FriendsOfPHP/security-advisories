@@ -1,6 +1,7 @@
 title:     RichEditor mention attributes can be used for stored XSS
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-3mm4-j4v5-px8p
 cve:       ~
+ghsa: GHSA-3mm4-j4v5-px8p
 branches:
     4.x:
         time:     2026-11-21 23:20:13

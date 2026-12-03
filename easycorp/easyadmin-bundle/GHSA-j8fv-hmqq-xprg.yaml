@@ -1,5 +1,6 @@
 title:     Uploaded files can be stored outside the upload directory
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-j8fv-hmqq-xprg
+ghsa: GHSA-j8fv-hmqq-xprg
 branches:
     5.x:
         time:     2026-11-17 07:22:19

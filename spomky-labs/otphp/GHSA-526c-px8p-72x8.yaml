@@ -1,6 +1,7 @@
 title: 'Unbounded counter parameter in a provisioning URI triggers an uncaught TypeError in HOTP verification'
 link: 'https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-526c-px8p-72x8'
 cve: ~
+ghsa: GHSA-526c-px8p-72x8
 branches:
     11.4.x:
         versions: ['<11.4.4']

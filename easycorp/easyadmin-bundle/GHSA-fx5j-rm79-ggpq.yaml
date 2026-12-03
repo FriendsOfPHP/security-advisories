@@ -1,5 +1,6 @@
 title:     'Stored XSS: SlugField and unmapped fields printed raw by text template'
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-fx5j-rm79-ggpq
+ghsa: GHSA-fx5j-rm79-ggpq
 branches:
     4.x:
         time:     2026-11-17 07:20:13

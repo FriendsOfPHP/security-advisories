@@ -1,6 +1,7 @@
 title:     phpseclib unbounded PBKDF iteration count in encrypted key/PFX/CMS parsing enables CPU-exhaustion DoS
 link:      https://github.com/phpseclib/phpseclib/security/advisories/GHSA-w3p9-g4p2-h3rr
 cve:       ~
+ghsa: GHSA-w3p9-g4p2-h3rr
 branches:
     "4.0":
         time:     2026-11-02 10:55:05

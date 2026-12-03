@@ -1,6 +1,7 @@
 title:     Disabled action schemas can still persist submitted state
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-48v4-qfrc-cp5m
 cve:       ~
+ghsa: GHSA-48v4-qfrc-cp5m
 branches:
     3.x:
         time:     2026-11-21 23:15:59

@@ -1,6 +1,7 @@
 title: 'Attribute certificate signatures are exempt from the configured signature algorithm and RSA key size policy'
 link: 'https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-85g4-f9rx-c6ww'
 cve: ~
+ghsa: GHSA-85g4-f9rx-c6ww
 branches:
     1.6.x:
         versions: ['<1.6.2']

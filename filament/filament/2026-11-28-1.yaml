@@ -1,6 +1,7 @@
 title:     Malformed login input can disclose registered email addresses
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-55rq-957v-cqc2
 cve:       ~
+ghsa: GHSA-55rq-957v-cqc2
 branches:
     3.x:
         time:     2026-11-28 21:44:48

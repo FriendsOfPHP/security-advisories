@@ -1,5 +1,6 @@
 title:     "Percent-encoded API path bypasses shop API ownership filters, exposing and modifying other customers' data"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-cqw6-3fwg-cfv4
+ghsa: GHSA-cqw6-3fwg-cfv4
 branches:
     2.0.x:
         time:     ~

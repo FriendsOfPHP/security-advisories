@@ -1,6 +1,7 @@
 title:     Queued email verification may allow users to verify addresses they do not control
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-f8rw-5vfc-g5x5
 cve:       ~
+ghsa: GHSA-f8rw-5vfc-g5x5
 branches:
     3.x:
         time:     2026-11-28 21:44:48

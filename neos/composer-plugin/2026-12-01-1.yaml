@@ -1,6 +1,7 @@
 title:     Path traversal in install path lets packages be installed outside the project directory
 link:      https://github.com/neos/composer-plugin/security/advisories/GHSA-4jjf-35fc-hjhw
 cve:       ~
+ghsa: GHSA-4jjf-35fc-hjhw
 branches:
     2.x:
         time:     2026-12-01 09:45:00

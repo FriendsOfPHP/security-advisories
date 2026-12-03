@@ -1,6 +1,7 @@
 title:     Bundled Livewire requests can mix panel tenancy context
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-gp6w-mvvj-9vxp
 cve:       ~
+ghsa: GHSA-gp6w-mvvj-9vxp
 branches:
     4.x:
         time:     2026-11-21 23:20:13

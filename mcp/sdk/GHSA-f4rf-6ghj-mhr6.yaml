@@ -1,6 +1,7 @@
 title:     OAuth middleware endpoints bypass request body limits and allow unauthenticated memory exhaustion
 link:      https://github.com/modelcontextprotocol/php-sdk/security/advisories/GHSA-f4rf-6ghj-mhr6
 cve:       ~
+ghsa: GHSA-f4rf-6ghj-mhr6
 branches:
     main:
         time:     2026-10-18 14:45:00

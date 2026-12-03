@@ -1,6 +1,7 @@
 title:     RichEditor attachment authorization bypasses may expose private files
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-h942-2fcp-6xcf
 cve:       ~
+ghsa: GHSA-h942-2fcp-6xcf
 branches:
     4.x:
         time:     2026-11-28 21:45:05

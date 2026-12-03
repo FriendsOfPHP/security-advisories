@@ -1,5 +1,6 @@
 title:     Path traversal via decode-after-check in the image insert tag (see GHSA-r7cf-mfp4-r23h)
 link:      https://github.com/contao/contao/security/advisories/GHSA-r7cf-mfp4-r23h
+ghsa: GHSA-r7cf-mfp4-r23h
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

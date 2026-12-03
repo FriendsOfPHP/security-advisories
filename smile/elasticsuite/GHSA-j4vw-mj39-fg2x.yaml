@@ -1,6 +1,7 @@
 title: 'SQL injection in the admin Thesaurus grid "Terms" filter'
 link: 'https://github.com/Smile-SA/elasticsuite/security/advisories/GHSA-j4vw-mj39-fg2x'
 cve: ~
+ghsa: GHSA-j4vw-mj39-fg2x
 branches:
     '2.10.x':
         time: '2026-11-23 19:16:02'

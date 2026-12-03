@@ -1,6 +1,7 @@
 title:     Restricted editors can replace asset files, bypassing live-publish restriction
 link:      https://github.com/neos/neos-development-collection/security/advisories/GHSA-4qm2-287m-mx92
 cve:       ~
+ghsa: GHSA-4qm2-287m-mx92
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

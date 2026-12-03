@@ -1,6 +1,7 @@
 title:     Possible SQL injection in widget field value
 link:      https://github.com/terminal42/contao-tablelookupwizard/security/advisories/GHSA-v3mr-gp7j-pw5w
 cve:       ~
+ghsa: GHSA-v3mr-gp7j-pw5w
 branches:
     master:
         time:     2022-02-04 08:13:00

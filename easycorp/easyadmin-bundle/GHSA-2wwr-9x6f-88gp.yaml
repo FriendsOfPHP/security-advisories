@@ -1,5 +1,6 @@
 title:     Path traversal and reflected XSS in Flag and Icon Twig components
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-2wwr-9x6f-88gp
+ghsa: GHSA-2wwr-9x6f-88gp
 branches:
     4.x:
         time:     2026-05-28 18:30:00

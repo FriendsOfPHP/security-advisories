@@ -1,6 +1,7 @@
 title: 'RSA1_5 (RSAES-PKCS1-v1_5) decryption lacks implicit rejection, exposing a Bleichenbacher/Marvin padding oracle'
 link: 'https://github.com/web-token/jwt-framework/security/advisories/GHSA-5739-39v2-5754'
 cve: ~
+ghsa: GHSA-5739-39v2-5754
 branches:
     3.4.x:
         versions: ['<3.4.10']

@@ -1,6 +1,7 @@
 title: 'TOTP::expiresIn() throws an uncaught TypeError for a provisioning URI with a future epoch and a very large period'
 link: 'https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-4v5c-4hwq-6f6m'
 cve: ~
+ghsa: GHSA-4v5c-4hwq-6f6m
 branches:
     11.4.x:
         versions: ['>=11.4.0', '<11.4.4']

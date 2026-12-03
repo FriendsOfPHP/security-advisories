@@ -1,5 +1,6 @@
 title:     "Payment gateway configuration values are resolved as container parameters, services and callables"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-vhpc-rcxq-vfgr
+ghsa: GHSA-vhpc-rcxq-vfgr
 branches:
     1.9.x:
         time:     ~

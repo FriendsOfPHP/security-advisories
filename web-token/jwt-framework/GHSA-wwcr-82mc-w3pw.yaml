@@ -1,6 +1,7 @@
 title: 'RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE''s content encryption key through a decryption oracle'
 link: 'https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw'
 cve: ~
+ghsa: GHSA-wwcr-82mc-w3pw
 branches:
     3.4.x:
         versions: ['<3.4.13']

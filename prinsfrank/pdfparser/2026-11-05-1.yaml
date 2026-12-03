@@ -1,6 +1,7 @@
 title: "Memory exhaustion when decoding malicious zlib/deflate streams"
 link: https://github.com/PrinsFrank/pdfparser/security/advisories/GHSA-gv74-739g-57r7
 cve: ~
+ghsa: GHSA-gv74-739g-57r7
 branches:
     0.x:
         time: ~

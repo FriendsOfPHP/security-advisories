@@ -1,5 +1,6 @@
 title:     String options that match a PHP function name are called as functions
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-h72x-jh3r-wmqj
+ghsa: GHSA-h72x-jh3r-wmqj
 branches:
     4.x:
         time:     2026-11-25 08:08:09

@@ -1,6 +1,7 @@
 title:     Signature validation bypass
 link:      https://github.com/litesaml/lightsaml/security/advisories/GHSA-rm7m-7jq4-gw46
 cve:       ~
+ghsa: GHSA-rm7m-7jq4-gw46
 branches:
     6.x:
         time:     2026-10-16 15:32:15

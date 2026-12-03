@@ -1,5 +1,6 @@
 title:     setPermissions() drops earlier permissions, exposing restricted actions
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-p5jc-cccc-2r4f
+ghsa: GHSA-p5jc-cccc-2r4f
 branches:
     4.x:
         time:     2026-11-17 07:20:13

@@ -1,6 +1,7 @@
 title: 'Chacha20Poly1305 key-encryption algorithm discards the Poly1305 authentication tag, performing no authentication on decryption'
 link: 'https://github.com/web-token/jwt-framework/security/advisories/GHSA-6vvh-pxr4-25r7'
 cve: ~
+ghsa: GHSA-6vvh-pxr4-25r7
 branches:
     3.4.x:
         versions: ['<3.4.10']

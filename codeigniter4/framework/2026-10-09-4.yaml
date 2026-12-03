@@ -1,5 +1,6 @@
 title:     "Multi-file upload validation bypass via an empty file entry (see GHSA-cwxp-v62r-xwx2)"
 link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-cwxp-v62r-xwx2
+ghsa: GHSA-cwxp-v62r-xwx2
 branches:
     master:
         time:     2026-10-09 13:55:19

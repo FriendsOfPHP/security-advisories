@@ -1,5 +1,6 @@
 title:     "Changing the e-mail address through the Shop API skips account re-verification"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-fpgw-g9hj-m43q
+ghsa: GHSA-fpgw-g9hj-m43q
 branches:
     1.9.x:
         time:     ~

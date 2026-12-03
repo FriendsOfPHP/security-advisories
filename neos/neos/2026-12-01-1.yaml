@@ -1,6 +1,7 @@
 title:     Backend users can modify other users' electronic addresses via User Settings module
 link:      https://github.com/neos/neos-development-collection/security/advisories/GHSA-jpfx-76cc-7hqq
 cve:       ~
+ghsa: GHSA-jpfx-76cc-7hqq
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

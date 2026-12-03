@@ -1,5 +1,6 @@
 title:     "Unpublished product reviews disclosed through the Shop API item endpoint"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-5mpg-w6q2-2vrw
+ghsa: GHSA-5mpg-w6q2-2vrw
 branches:
     1.9.x:
         time:     ~

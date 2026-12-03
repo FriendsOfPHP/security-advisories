@@ -120,7 +120,7 @@ final class Validate extends Command
                 $data = $this->parser->parse(file_get_contents($file));
 
                 // validate first level keys
-                if ($keys = array_diff(array_keys($data), array('reference', 'branches', 'title', 'link', 'cve', 'composer-repository'))) {
+                if ($keys = array_diff(array_keys($data), array('reference', 'branches', 'title', 'link', 'cve', 'ghsa', 'composer-repository'))) {
                     foreach ($keys as $key) {
                         $messages[$path][] = sprintf('Key "%s" is not supported.', $key);
                     }
@@ -157,6 +157,19 @@ final class Validate extends Command
 
                 if (isset($data['cve']) && !str_starts_with($data['cve'], 'CVE-')) {
                     $messages[$path][] = '"cve" must be a valid CVE number when provided.';
+                }
+
+                // The regex for GHSA identifiers is validated on https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/github-advisory-database#ghsa-ids
+                if (isset($data['ghsa']) && (!\is_string($data['ghsa']) || !preg_match('/^GHSA(-[23456789cfghjmpqrvwx]{4}){3}$/D', $data['ghsa']))) {
+                    $messages[$path][] = '"ghsa" must be a valid GHSA identifier when provided';
+                }
+
+                if (isset($data['link']) && preg_match('#^https://github.com/(?:.+/)advisories/(GHSA(?:-[23456789cfghjmpqrvwx]{4}){3})$#', $data['link'], $matches)) {
+                    if (!isset($data['ghsa'])) {
+                        $messages[$path][] = '"ghsa" must be set when the link is a GitHub advisory';
+                    } elseif ($data['ghsa'] !== $matches[1]) {
+                        $messages[$path][] = '"ghsa" does not match the linked GitHub advisory';
+                    }
                 }
 
                 if (!isset($data['branches'])) {

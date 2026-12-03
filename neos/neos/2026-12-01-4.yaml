@@ -1,6 +1,7 @@
 title:     "User manager can add additional roles to self"
 link:      https://github.com/neos/neos-development-collection/security/advisories/GHSA-2cj2-h3gf-63wg
 cve:       ~
+ghsa: GHSA-2cj2-h3gf-63wg
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

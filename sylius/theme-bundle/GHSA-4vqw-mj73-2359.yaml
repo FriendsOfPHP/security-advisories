@@ -1,5 +1,6 @@
 title:     "Template path traversal in theme template locators"
 link:      https://github.com/Sylius/SyliusThemeBundle/security/advisories/GHSA-4vqw-mj73-2359
+ghsa: GHSA-4vqw-mj73-2359
 branches:
     2.0.x:
         time:     ~

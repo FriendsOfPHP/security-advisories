@@ -1,6 +1,7 @@
 title: 'RSA signature verification accepts trivially forged signatures under keys with public exponent 1'
 link: 'https://github.com/web-auth/cose-lib/security/advisories/GHSA-rh56-4rc8-hj58'
 cve: ~
+ghsa: GHSA-rh56-4rc8-hj58
 branches:
     4.7.x:
         versions: ['<4.7.2']

@@ -1,6 +1,7 @@
 title: 'Missing ACL check on form and form field admin controllers'
 link: 'https://github.com/Alekseon/magento2-custom-forms-builder/security/advisories/GHSA-pwc3-46j3-p3p8'
 cve: ~
+ghsa: GHSA-pwc3-46j3-p3p8
 branches:
     '102.4.x':
         time: '2026-11-23 10:28:08'

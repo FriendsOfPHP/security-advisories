@@ -1,6 +1,7 @@
 title: 'Unbounded exponent in BigFloat and DecimalFraction tags allows uncatchable memory exhaustion'
 link: 'https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-pf28-pvhp-7mm5'
 cve: ~
+ghsa: GHSA-pf28-pvhp-7mm5
 branches:
     3.3.x:
         versions: ['<3.3.4']

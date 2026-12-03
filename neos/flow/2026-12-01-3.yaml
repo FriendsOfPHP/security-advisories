@@ -1,6 +1,7 @@
 title:     Unanchored SHA1 check in ResourceTypeConverter allowed to import arbitrary paths
 link:      https://github.com/neos/flow-development-collection/security/advisories/GHSA-w95m-jch5-4w86
 cve:       ~
+ghsa: GHSA-w95m-jch5-4w86
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

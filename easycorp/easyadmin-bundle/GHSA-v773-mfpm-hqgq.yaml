@@ -1,5 +1,6 @@
 title:     setPermission() on form tabs, columns and fieldsets only hides their heading
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-v773-mfpm-hqgq
+ghsa: GHSA-v773-mfpm-hqgq
 branches:
     4.x:
         time:     2026-11-25 08:08:09

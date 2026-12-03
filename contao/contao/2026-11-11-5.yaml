@@ -1,5 +1,6 @@
 title:     Contao crawler leaks confidental headers (see GHSA-26h3-f97j-vj85)
 link:      https://github.com/contao/contao/security/advisories/GHSA-26h3-f97j-vj85
+ghsa: GHSA-26h3-f97j-vj85
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

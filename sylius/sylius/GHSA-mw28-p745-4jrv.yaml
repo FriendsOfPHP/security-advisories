@@ -1,5 +1,6 @@
 title:     "A disabled API stays reachable through a percent-encoded path"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-mw28-p745-4jrv
+ghsa: GHSA-mw28-p745-4jrv
 branches:
     1.9.x:
         time:     ~

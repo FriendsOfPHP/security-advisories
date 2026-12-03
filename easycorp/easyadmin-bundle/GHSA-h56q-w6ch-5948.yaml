@@ -1,5 +1,6 @@
 title:     CRUD controllers exposed in every dashboard despite allowedDashboards
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-h56q-w6ch-5948
+ghsa: GHSA-h56q-w6ch-5948
 branches:
     4.x:
         time:     2026-11-17 07:20:13

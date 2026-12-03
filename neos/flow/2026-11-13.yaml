@@ -1,6 +1,7 @@
 title:     Unauthenticated arbitrary file upload / potential RCE
 link:      https://github.com/neos/flow-development-collection/security/advisories/GHSA-7wrr-qcrp-4hhf
 cve:       ~
+ghsa: GHSA-7wrr-qcrp-4hhf
 branches:
     8.3.x:
         time:     2026-11-13 09:05:59

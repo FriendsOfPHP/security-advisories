@@ -1,5 +1,6 @@
 title:     "Path traversal in sanitize_filename() via backslash sequences (see GHSA-9j59-qcxw-q7qm)"
 link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-9j59-qcxw-q7qm
+ghsa: GHSA-9j59-qcxw-q7qm
 branches:
     master:
         time:     2026-11-01 15:59:32

@@ -1,6 +1,7 @@
 title:     Cryptographic side-channels in PHPECC
 link:      https://github.com/advisories/GHSA-346h-749j-r28w
 cve:       ~
+ghsa: GHSA-346h-749j-r28w
 branches:
     0.x:
         time:     2024-04-24 00:00:00

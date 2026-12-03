@@ -1,6 +1,7 @@
 title:     AAD parameter not correctly bound in File cryptography
 link:      https://github.com/paragonie/halite/security/advisories/GHSA-jw8x-c445-phrm
 cve:       ~
+ghsa: GHSA-jw8x-c445-phrm
 branches:
     master:
         time:     2026-11-06 12:00:00

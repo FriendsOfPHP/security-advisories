@@ -1,6 +1,7 @@
 title: 'Missing ACL check on the product URL regeneration mass action'
 link: 'https://github.com/elgentos/magento2-regenerate-catalog-urls/security/advisories/GHSA-3638-7rg3-q5xf'
 cve: ~
+ghsa: GHSA-3638-7rg3-q5xf
 branches:
     '0.4.x':
         time: '2026-11-25 12:29:58'

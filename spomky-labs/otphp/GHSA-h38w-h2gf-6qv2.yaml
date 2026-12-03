@@ -1,6 +1,7 @@
 title: 'Label validation accepts an encoded colon at the start of the account name'
 link: 'https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-h38w-h2gf-6qv2'
 cve: ~
+ghsa: GHSA-h38w-h2gf-6qv2
 branches:
     11.4.x:
         versions: ['>=11.4.0', '<11.4.4']

@@ -1,6 +1,7 @@
 title:     Unauthenticated publishing of arbitrary files by overriding the server-side resource collection
 link:      https://github.com/neos/flow-development-collection/security/advisories/GHSA-qxxj-fvrv-j2jw
 cve:       ~
+ghsa: GHSA-qxxj-fvrv-j2jw
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

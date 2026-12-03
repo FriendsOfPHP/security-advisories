@@ -1,5 +1,6 @@
 title:     Insufficient CSRF protection for backend login (see GHSA-rgq4-cg48-xjxj)
 link:      https://github.com/contao/contao/security/advisories/GHSA-rgq4-cg48-xjxj
+ghsa: GHSA-rgq4-cg48-xjxj
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

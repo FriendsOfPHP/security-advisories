@@ -1,6 +1,7 @@
 title: 'Stored XSS vulnerability in inline-span cite attribute handling'
 link: 'https://github.com/textile/php-textile/security/advisories/GHSA-8c32-52rh-j928'
 cve: ~
+ghsa: GHSA-8c32-52rh-j928
 branches:
     'master':
         time: '2026-08-21 18:25:39'

@@ -1,5 +1,6 @@
 title:     Crafted links can change what delete buttons and boolean switches act on
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-jqfc-9phg-ghr7
+ghsa: GHSA-jqfc-9phg-ghr7
 branches:
     4.x:
         time:     2026-11-25 08:08:09

@@ -1,6 +1,7 @@
 title: 'Client override of authenticatorAttachment or residentKey resets the user verification of a creation profile to preferred'
 link: 'https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2989-5cjp-qc2p'
 cve: ~
+ghsa: GHSA-2989-5cjp-qc2p
 branches:
     5.3.x:
         versions: ['>=3.0.0', '<5.3.15']

@@ -1,6 +1,7 @@
 title:     CreateAction relationship data can be applied to an existing record
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-hg8c-74fp-56wv
 cve:       ~
+ghsa: GHSA-hg8c-74fp-56wv
 branches:
     3.x:
         time:     2026-11-21 23:15:59

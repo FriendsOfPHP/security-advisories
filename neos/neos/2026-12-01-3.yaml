@@ -1,6 +1,7 @@
 title:     "Site-switch login tokens never expire because SimpleFileBackend ignores the 30 s lifetime"
 link:      https://github.com/neos/neos-development-collection/security/advisories/GHSA-rvv6-qv45-vwwp
 cve:       ~
+ghsa: GHSA-rvv6-qv45-vwwp
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

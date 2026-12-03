@@ -1,6 +1,7 @@
 title:     Notification payload processing can cause resource exhaustion
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-qx7h-xx2w-hx75
 cve:       ~
+ghsa: GHSA-qx7h-xx2w-hx75
 branches:
     3.x:
         time:     2026-11-28 21:44:48

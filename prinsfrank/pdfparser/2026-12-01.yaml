@@ -1,6 +1,7 @@
 title: "Unbounded recursion in compressed object content resolution"
 link: https://github.com/PrinsFrank/pdfparser/security/advisories/GHSA-qg29-r685-5jhq
 cve: ~
+ghsa: GHSA-qg29-r685-5jhq
 branches:
     0.x:
         time: ~

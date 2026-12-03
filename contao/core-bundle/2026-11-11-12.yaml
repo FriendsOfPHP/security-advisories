@@ -1,5 +1,6 @@
 title:     Stored cross-site scripting in the file manager via crafted filenames (see GHSA-xh3r-77ch-frm3)
 link:      https://github.com/contao/contao/security/advisories/GHSA-xh3r-77ch-frm3
+ghsa: GHSA-xh3r-77ch-frm3
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00
