@@ -164,6 +164,14 @@ final class Validate extends Command
                     $messages[$path][] = '"ghsa" must be a valid GHSA identifier when provided';
                 }
 
+                if (isset($data['link']) && preg_match('#^https://github.com/(?:.+/)advisories/(GHSA(?:-[23456789cfghjmpqrvwx]{4}){3})$#', $data['link'], $matches)) {
+                    if (!isset($data['ghsa'])) {
+                        $messages[$path][] = '"ghsa" must be set when the link is a GitHub advisory';
+                    } elseif ($data['ghsa'] !== $matches[1]) {
+                        $messages[$path][] = '"ghsa" does not match the linked GitHub advisory';
+                    }
+                }
+
                 if (!isset($data['branches'])) {
                     $progress->advance();
 
