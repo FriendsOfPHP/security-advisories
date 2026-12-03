@@ -1,5 +1,6 @@
 title:     CRUD routes ignore dashboard routeOptions and can bypass access_control
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-79rr-99xc-qph7
+ghsa: GHSA-79rr-99xc-qph7
 branches:
     4.x:
         time:     2026-11-17 07:20:13

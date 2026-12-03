@@ -1,5 +1,6 @@
 title:     Search and sort use fields hidden with setPermission()
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-x7m7-8grf-r6m2
+ghsa: GHSA-x7m7-8grf-r6m2
 branches:
     4.x:
         time:     2026-11-25 08:08:09

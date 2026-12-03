@@ -1,5 +1,6 @@
 title:     Server-side request forgery via unvalidated feed URL in the legacy RSS reader module (see GHSA-4mx5-xq7q-77cm)
 link:      https://github.com/contao/contao/security/advisories/GHSA-4mx5-xq7q-77cm
+ghsa: GHSA-4mx5-xq7q-77cm
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

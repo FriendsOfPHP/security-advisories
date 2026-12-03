@@ -1,6 +1,7 @@
 title: 'Quadratic backtracing in span tag handling'
 link: 'https://github.com/textile/php-textile/security/advisories/GHSA-g2xq-387j-r2vx'
 cve: ~
+ghsa: GHSA-g2xq-387j-r2vx
 branches:
     'master':
         time: '2026-11-26 13:13:09'

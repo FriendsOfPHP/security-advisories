@@ -1,6 +1,7 @@
 title: Remote code execution via evaluation of user-controlled input in validation rules
 link: https://github.com/dedoc/scramble/security/advisories/GHSA-4rm2-28vj-fj39
 cve: ~
+ghsa: GHSA-4rm2-28vj-fj39
 branches:
     main:
         time:     2026-04-27 20:30:00 

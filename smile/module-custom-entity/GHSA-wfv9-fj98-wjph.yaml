@@ -1,6 +1,7 @@
 title: 'Missing authorization on custom entity mass delete'
 link: 'https://github.com/Smile-SA/magento2-module-custom-entity/security/advisories/GHSA-wfv9-fj98-wjph'
 cve: ~
+ghsa: GHSA-wfv9-fj98-wjph
 branches:
     '1.3.x':
         time: '2026-11-24 14:31:21'

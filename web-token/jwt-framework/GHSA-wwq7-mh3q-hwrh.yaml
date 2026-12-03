@@ -1,6 +1,7 @@
 title: 'ECDH-ES: an oversized "epk" coordinate costs seconds to minutes of CPU per token when PHP has no GMP extension'
 link: 'https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwq7-mh3q-hwrh'
 cve: ~
+ghsa: GHSA-wwq7-mh3q-hwrh
 branches:
     3.4.x:
         versions: ['>=2.2.0', '<3.4.13']

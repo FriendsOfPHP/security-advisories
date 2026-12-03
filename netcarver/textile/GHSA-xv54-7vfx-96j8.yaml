@@ -1,6 +1,7 @@
 title: 'Quadratic backtracking in paragraph and heading line-break conversion'
 link: 'https://github.com/textile/php-textile/security/advisories/GHSA-xv54-7vfx-96j8'
 cve: ~
+ghsa: GHSA-xv54-7vfx-96j8
 branches:
     'master':
         time: '2026-11-02 17:44:09'

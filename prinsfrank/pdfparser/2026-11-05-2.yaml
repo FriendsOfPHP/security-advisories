@@ -1,6 +1,7 @@
 title: "Unbounded recursion in compressed object resolution"
 link: https://github.com/PrinsFrank/pdfparser/security/advisories/GHSA-j946-cc6f-666c
 cve: ~
+ghsa: GHSA-j946-cc6f-666c
 branches:
     0.x:
         time: ~

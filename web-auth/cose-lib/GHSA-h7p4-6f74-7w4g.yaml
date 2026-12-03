@@ -1,6 +1,7 @@
 title: 'Ed25519 private key recovery when EdDSA::sign() is given a public key inconsistent with the private seed'
 link: 'https://github.com/web-auth/cose-lib/security/advisories/GHSA-h7p4-6f74-7w4g'
 cve: ~
+ghsa: GHSA-h7p4-6f74-7w4g
 branches:
     4.7.x:
         versions: ['>=2.1.0', '<4.7.2']

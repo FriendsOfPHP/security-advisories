@@ -1,6 +1,7 @@
 title:     "CSRF in backend modules: state-changing actions executable via GET"
 link:      https://github.com/neos/neos-development-collection/security/advisories/GHSA-944w-5hjq-x6vh
 cve:       ~
+ghsa: GHSA-944w-5hjq-x6vh
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

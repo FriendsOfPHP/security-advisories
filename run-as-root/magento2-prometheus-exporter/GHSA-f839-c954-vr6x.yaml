@@ -1,6 +1,7 @@
 title: 'Metrics endpoint is readable without authentication by default'
 link: 'https://github.com/run-as-root/magento2-prometheus-exporter/security/advisories/GHSA-f839-c954-vr6x'
 cve: ~
+ghsa: GHSA-f839-c954-vr6x
 branches:
     '4.x':
         time: '2026-11-25 10:56:46'

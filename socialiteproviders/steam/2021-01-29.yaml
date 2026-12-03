@@ -1,5 +1,6 @@
 title:     Authentication bypass via attacker provided openid server
 link:      https://github.com/SocialiteProviders/Steam/security/advisories/GHSA-hhw9-35p2-q2c5
+ghsa: GHSA-hhw9-35p2-q2c5
 branches:
   "1.0":
     time: null

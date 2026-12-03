@@ -1,5 +1,6 @@
 title:     NoPrivateNetworkExceptRootPagesHttpClient does not pin the checked IP of cached hosts (see GHSA-wvj5-rchg-986m)
 link:      https://github.com/contao/contao/security/advisories/GHSA-wvj5-rchg-986m
+ghsa: GHSA-wvj5-rchg-986m
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

@@ -1,5 +1,6 @@
 title:     Nested CRUD forms ignore setEntityPermission() of their controller
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-7435-rgcw-xrhf
+ghsa: GHSA-7435-rgcw-xrhf
 branches:
     4.x:
         time:     2026-11-17 07:20:13

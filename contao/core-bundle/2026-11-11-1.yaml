@@ -1,5 +1,6 @@
 title:     HTML sanitizer is vulnerable to DOM clobbering (see GHSA-58r4-2p86-jp4x)
 link:      https://github.com/contao/contao/security/advisories/GHSA-58r4-2p86-jp4x
+ghsa: GHSA-58r4-2p86-jp4x
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

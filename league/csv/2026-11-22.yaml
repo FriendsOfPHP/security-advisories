@@ -1,5 +1,6 @@
 title: CharsetConverter - Denial of Service through unbounded buffering of invalid multibyte sequences
 link: https://github.com/thephpleague/csv/security/advisories/GHSA-m9j4-54gj-jvf8
+ghsa: GHSA-m9j4-54gj-jvf8
 reference: composer://league/csv
 branches:
     9.x:

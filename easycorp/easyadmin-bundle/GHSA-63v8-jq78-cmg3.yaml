@@ -1,5 +1,6 @@
 title:     FileField and ImageField skip upload restrictions in some cases
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-63v8-jq78-cmg3
+ghsa: GHSA-63v8-jq78-cmg3
 branches:
     4.x:
         time:     2026-11-25 08:08:09

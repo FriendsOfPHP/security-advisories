@@ -1,5 +1,6 @@
 title:     "View Parser auto-escaping bypass via sequential substitution leads to cross-site scripting (see GHSA-vgrf-mv2j-gp8w)"
 link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-vgrf-mv2j-gp8w
+ghsa: GHSA-vgrf-mv2j-gp8w
 branches:
     master:
         time:     2026-10-09 13:02:40

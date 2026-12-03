@@ -1,5 +1,6 @@
 title:     Cross-site scripting in the Colorbox caption (see GHSA-rr85-7j77-pppg)
 link:      https://github.com/contao-components/colorbox/security/advisories/GHSA-rr85-7j77-pppg
+ghsa: GHSA-rr85-7j77-pppg
 branches:
     main:
         time:     2026-08-25 06:40:00

@@ -1,6 +1,7 @@
 title:     Crafted repeated item keys can affect validation and disabled fields
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-p7xm-2qqv-j6pp
 cve:       ~
+ghsa: GHSA-p7xm-2qqv-j6pp
 branches:
     3.x:
         time:     2026-11-21 23:15:59

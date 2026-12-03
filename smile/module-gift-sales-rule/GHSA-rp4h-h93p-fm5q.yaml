@@ -1,6 +1,7 @@
 title: 'Gift item price bypass and unauthorized gift rule usage'
 link: 'https://github.com/Smile-SA/magento2-module-gift-sales-rule/security/advisories/GHSA-rp4h-h93p-fm5q'
 cve: ~
+ghsa: GHSA-rp4h-h93p-fm5q
 branches:
     '1.2.x':
         time: '2026-11-24 14:31:02'

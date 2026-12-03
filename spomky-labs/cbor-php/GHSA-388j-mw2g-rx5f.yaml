@@ -1,6 +1,7 @@
 title: 'Map keys are stored as native PHP array offsets, causing an uncaught TypeError and silent key collisions'
 link: 'https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-388j-mw2g-rx5f'
 cve: ~
+ghsa: GHSA-388j-mw2g-rx5f
 branches:
     3.3.x:
         versions: ['<3.3.4']

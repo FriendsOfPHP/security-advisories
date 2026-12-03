@@ -1,6 +1,7 @@
 title:     TrustedProxiesMiddleware resolves the client IP to the proxy's own address when the first X-Forwarded-For entry is private, reserved or invalid
 link:      https://github.com/neos/flow-development-collection/security/advisories/GHSA-5pgw-rhhm-84jj
 cve:       ~
+ghsa: GHSA-5pgw-rhhm-84jj
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

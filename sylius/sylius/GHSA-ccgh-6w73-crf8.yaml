@@ -1,5 +1,6 @@
 title:     "Channel-based payment method restriction bypass on shop payment request API endpoint"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-ccgh-6w73-crf8
+ghsa: GHSA-ccgh-6w73-crf8
 branches:
     2.0.x:
         time:     ~

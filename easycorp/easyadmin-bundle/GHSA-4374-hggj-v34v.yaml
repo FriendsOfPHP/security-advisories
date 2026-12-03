@@ -1,5 +1,6 @@
 title:     routeName bypasses multi-attribute access_control rules (unanimous strategy)
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-4374-hggj-v34v
+ghsa: GHSA-4374-hggj-v34v
 branches:
     4.x:
         time:     2026-11-17 07:20:13

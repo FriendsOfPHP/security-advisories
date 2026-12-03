@@ -1,5 +1,6 @@
 title:     "Host header injection in the shop password reset e-mail link when the channel has no hostname"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-v78h-66q4-h9px
+ghsa: GHSA-v78h-66q4-h9px
 branches:
     1.9.x:
         time:     ~

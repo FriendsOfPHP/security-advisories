@@ -1,5 +1,6 @@
 title:     Forced download of uploaded files can be bypassed
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-rjcw-39g5-9hqr
+ghsa: GHSA-rjcw-39g5-9hqr
 branches:
     5.x:
         time:     2026-11-25 08:06:35

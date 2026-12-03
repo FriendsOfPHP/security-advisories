@@ -1,5 +1,6 @@
 title:     Cross-site scripting in the figure insert tag (see GHSA-pc2r-hvrc-f4v6)
 link:      https://github.com/contao/contao/security/advisories/GHSA-pc2r-hvrc-f4v6
+ghsa: GHSA-pc2r-hvrc-f4v6
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

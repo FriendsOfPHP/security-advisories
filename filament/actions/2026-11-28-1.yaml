@@ -1,6 +1,7 @@
 title:     Formula injection protection can be bypassed in generated exports
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-fmr3-x9wj-2j25
 cve:       ~
+ghsa: GHSA-fmr3-x9wj-2j25
 branches:
     4.x:
         time:     2026-11-28 21:45:05

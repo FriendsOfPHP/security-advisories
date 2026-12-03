@@ -1,6 +1,7 @@
 title:     DQL injection in Doctrine Query::in() when a non-array operand is passed
 link:      https://github.com/neos/flow-development-collection/security/advisories/GHSA-6gwx-g2pr-r9wv
 cve:       ~
+ghsa: GHSA-6gwx-g2pr-r9wv
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

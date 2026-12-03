@@ -1,5 +1,6 @@
 title:     Autocomplete uses fields and pages the user can't access
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-rrpv-c5fp-ppxr
+ghsa: GHSA-rrpv-c5fp-ppxr
 branches:
     4.x:
         time:     2026-11-25 08:08:09

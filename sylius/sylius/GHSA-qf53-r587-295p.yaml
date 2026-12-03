@@ -1,5 +1,6 @@
 title:     "Unvalidated file upload in the Admin API taxon image and avatar image endpoints"
 link:      https://github.com/Sylius/Sylius/security/advisories/GHSA-qf53-r587-295p
+ghsa: GHSA-qf53-r587-295p
 branches:
     1.6.x:
         time:     ~

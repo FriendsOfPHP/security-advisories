@@ -1,5 +1,6 @@
 title:     "Stripe webhook secret keys are written to the application log on every failed signature check"
 link:      https://github.com/Sylius/StripePlugin/security/advisories/GHSA-prw9-cw2r-f8rc
+ghsa: GHSA-prw9-cw2r-f8rc
 branches:
     1.0.x:
         time:     ~

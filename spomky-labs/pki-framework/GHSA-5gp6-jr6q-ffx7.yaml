@@ -1,6 +1,7 @@
 title: 'MD4, MD5 and SHA-1 certificate signatures are accepted with no way to restrict the algorithm set'
 link: 'https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-5gp6-jr6q-ffx7'
 cve: ~
+ghsa: GHSA-5gp6-jr6q-ffx7
 branches:
     1.6.x:
         versions: ['<1.6.2']

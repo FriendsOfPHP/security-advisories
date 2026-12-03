@@ -1,6 +1,7 @@
 title: 'CheckMetadataStatement skips the attestation trust path verification under the null AAGUID'
 link: 'https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2jv3-c2vg-rhc4'
 cve: ~
+ghsa: GHSA-2jv3-c2vg-rhc4
 branches:
     5.3.x:
         versions: ['>=3.0.0', '<5.3.13']

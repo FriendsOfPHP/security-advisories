@@ -1,6 +1,7 @@
 title:     Hidden pivot attributes may be exposed in relationship UI state
 link:      https://github.com/filamentphp/filament/security/advisories/GHSA-qv43-q4qj-j3gv
 cve:       ~
+ghsa: GHSA-qv43-q4qj-j3gv
 branches:
     4.x:
         time:     2026-11-28 21:45:05

@@ -1,5 +1,6 @@
 title: Path traversal in OpenAPI document route allows reading arbitrary files
 link: https://github.com/hms5232/laravel-swagger/security/advisories/GHSA-jmrx-p2pv-cj26
+ghsa: GHSA-jmrx-p2pv-cj26
 reference: composer://hms5232/laravel-swagger
 branches:
     0.x:

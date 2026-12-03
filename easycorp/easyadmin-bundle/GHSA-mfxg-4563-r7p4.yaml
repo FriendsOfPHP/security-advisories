@@ -1,5 +1,6 @@
 title:     Stored XSS in page titles via %entity_as_string% in escaped entity data
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-mfxg-4563-r7p4
+ghsa: GHSA-mfxg-4563-r7p4
 branches:
     4.x:
         time:     2026-11-17 07:20:13

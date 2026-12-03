@@ -1,5 +1,6 @@
 title:     Filemount access-control bypass in DC_Folder::editAll (see GHSA-9jfh-v443-w3fj)
 link:      https://github.com/contao/contao/security/advisories/GHSA-9jfh-v443-w3fj
+ghsa: GHSA-9jfh-v443-w3fj
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

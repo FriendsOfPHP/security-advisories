@@ -1,5 +1,6 @@
 title:     Potentially sensitive data exposure
 link:      https://github.com/GeniusesOfSymfony/WebSocketBundle/security/advisories/GHSA-wwgf-3xp7-cxj4
+ghsa: GHSA-wwgf-3xp7-cxj4
 branches:
     1.x:
         time:       2020-07-06 14:08:35

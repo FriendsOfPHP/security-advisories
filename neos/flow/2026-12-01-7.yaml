@@ -1,6 +1,7 @@
 title:     CIDR patterns wrongly match and IPv4-IN-V6 and other leading-zero IPv6 addresses in a V4 pattern
 link:      https://github.com/neos/flow-development-collection/security/advisories/GHSA-4hfq-73v4-27vj
 cve:       ~
+ghsa: GHSA-4hfq-73v4-27vj
 branches:
     8.3.x:
         time:     2026-12-01 09:45:00

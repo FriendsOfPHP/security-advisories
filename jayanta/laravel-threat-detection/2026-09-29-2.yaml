@@ -1,6 +1,7 @@
 title:     Marking a detection as a false positive could create a wider exclusion rule than intended
 link:      https://github.com/jay123anta/laravel-threat-detection/security/advisories/GHSA-rppj-hxxm-v5pr
 cve:       ~
+ghsa: GHSA-rppj-hxxm-v5pr
 branches:
     1.x:
         time:     2026-09-29 09:54:03

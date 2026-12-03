@@ -1,5 +1,6 @@
 title:     routeParams of routeName URLs are passed as controller arguments
 link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-f7rw-7wx5-3c54
+ghsa: GHSA-f7rw-7wx5-3c54
 branches:
     4.x:
         time:     2026-11-25 08:08:09

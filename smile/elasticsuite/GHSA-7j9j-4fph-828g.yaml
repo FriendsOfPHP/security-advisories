@@ -1,6 +1,7 @@
 title: 'SQL injection through unquoted SKUs in the widget "position by SKU" sort'
 link: 'https://github.com/Smile-SA/elasticsuite/security/advisories/GHSA-7j9j-4fph-828g'
 cve: ~
+ghsa: GHSA-7j9j-4fph-828g
 branches:
     '2.10.x':
         time: '2026-11-16 13:43:17'

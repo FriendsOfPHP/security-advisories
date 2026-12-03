@@ -1,5 +1,6 @@
 title:     Session invalidation upon enabling or disabling 2FA (see GHSA-5mg3-mv6j-57wc)
 link:      https://github.com/contao/contao/security/advisories/GHSA-5mg3-mv6j-57wc
+ghsa: GHSA-5mg3-mv6j-57wc
 branches:
     5.3.x:
         time:     2026-11-11 07:39:00

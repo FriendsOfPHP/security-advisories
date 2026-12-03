@@ -1,6 +1,7 @@
 title: 'Widget form submit stores records for forms not enabled for widget use'
 link: 'https://github.com/Alekseon/magento2-widget-forms/security/advisories/GHSA-259h-r874-8c9g'
 cve: ~
+ghsa: GHSA-259h-r874-8c9g
 branches:
     '102.5.x':
         time: '2026-11-21 18:42:37'

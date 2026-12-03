@@ -1,6 +1,7 @@
 title:     SQL Server LIMIT / OFFSET SQL Injection
 link:      https://github.com/laravel/framework/security/advisories/GHSA-4mg9-vhxq-vm7j
 cve:       ~
+ghsa: GHSA-4mg9-vhxq-vm7j
 branches:
     "6.x":
         time:     2021-04-28 13:18:19
