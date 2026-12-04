@@ -1,0 +1,9 @@
+title: The DKIM_selector, DKIM_domain, and DKIM_identity properties are not validated, permitting header injection
+link: https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0
+cve:
+ghsa: GHSA-69mx-xjj2-3m35
+branches:
+    7.x:
+        time: 2026-12-04 00:00:00
+        versions: [ '<7.4.0' ]
+reference: composer://phpmailer/phpmailer

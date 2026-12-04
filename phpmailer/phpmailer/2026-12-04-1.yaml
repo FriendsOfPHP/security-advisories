@@ -1,0 +1,9 @@
+title: Possible address injection when using SMTPUTF8 with non-SMTP mailers (e.g. mail())
+link: https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0
+cve:
+ghsa: GHSA-wpxm-6j67-ccr4
+branches:
+    6.x:
+        time: 2026-12-04 00:00:00
+        versions: [ '>=6.10.0', '<7.4.0' ]
+reference: composer://phpmailer/phpmailer

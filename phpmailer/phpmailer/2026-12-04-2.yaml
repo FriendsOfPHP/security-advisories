@@ -1,0 +1,9 @@
+title: Backslashes in attachment filenames are not escaped
+link: https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0
+cve:
+ghsa: GHSA-jqw7-rprw-3x24
+branches:
+    7.x:
+        time: 2026-12-04 00:00:00
+        versions: [ '<7.4.0' ]
+reference: composer://phpmailer/phpmailer

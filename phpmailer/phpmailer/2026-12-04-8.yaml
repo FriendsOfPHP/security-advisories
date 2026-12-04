@@ -1,0 +1,9 @@
+title: The html2text() method is vulnerable to ReDoS due to possible catastrophic backtracking in the pattern used to strip HTML tags.
+link: https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0
+cve:
+ghsa: GHSA-8pm4-gwh7-hq8h
+branches:
+    7.x:
+        time: 2026-12-04 00:00:00
+        versions: [ '<7.4.0' ]
+reference: composer://phpmailer/phpmailer
