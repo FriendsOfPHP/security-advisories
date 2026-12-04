@@ -1,0 +1,9 @@
+title: The type property is not sufficiently validated, permitting header injection in MIME sub-parts
+link: https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0
+cve:
+ghsa: GHSA-6p6c-7gc2-3mpg
+branches:
+    7.x:
+        time: 2026-12-04 00:00:00
+        versions: [ '<7.4.0' ]
+reference: composer://phpmailer/phpmailer

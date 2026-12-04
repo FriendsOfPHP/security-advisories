@@ -1,0 +1,9 @@
+title: PHPMailer will read any additional data in the input buffer after a TLS session is started with STARTTLS, which can result in the excess data appearing inside the TLS tunnel
+link: https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0
+cve:
+ghsa: GHSA-48ww-9fvv-776g
+branches:
+    7.x:
+        time: 2026-12-04 00:00:00
+        versions: [ '<7.4.0' ]
+reference: composer://phpmailer/phpmailer
