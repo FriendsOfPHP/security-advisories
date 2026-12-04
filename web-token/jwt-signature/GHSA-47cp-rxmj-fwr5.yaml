@@ -1,0 +1,9 @@
+title: 'Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application''s own keys'
+link: 'https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5'
+cve: ~
+ghsa: GHSA-47cp-rxmj-fwr5
+branches:
+    2.0.x:
+        versions: ['<2.0.4']
+        time: ~
+reference: 'composer://web-token/jwt-signature'
