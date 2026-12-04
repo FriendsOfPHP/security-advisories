@@ -1,0 +1,12 @@
+title: 'Denial of service through the shared headers of a general JSON JWE processed again for each recipient'
+link: 'https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr'
+cve: ~
+ghsa: GHSA-9wrh-rc32-f9pr
+branches:
+    4.2.x:
+        versions: ['<4.2.10']
+        time: 2026-12-04 08:34:21
+    4.3.x:
+        versions: ['>=4.3.0', '<4.3.1']
+        time: 2026-12-04 08:34:22
+reference: 'composer://web-token/jwt-framework'

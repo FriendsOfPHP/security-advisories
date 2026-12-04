@@ -1,0 +1,12 @@
+title: 'ECDH-SS reads an RSA private key of the key set as an elliptic curve scalar, which lets a third party forge tokens of the sender'
+link: 'https://github.com/web-token/jwt-framework/security/advisories/GHSA-p254-mv9f-8qjr'
+cve: ~
+ghsa: GHSA-p254-mv9f-8qjr
+branches:
+    4.2.x:
+        versions: ['>=4.2.7', '<4.2.10']
+        time: 2026-12-04 08:34:21
+    4.3.x:
+        versions: ['>=4.3.0', '<4.3.1']
+        time: 2026-12-04 08:34:22
+reference: 'composer://web-token/jwt-framework'
