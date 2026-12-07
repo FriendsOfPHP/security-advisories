@@ -1,0 +1,12 @@
+title: 'Zero-padded numeric parameters in a provisioning URI make the factory spend quadratic CPU time'
+link: 'https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-69fx-fc4h-wm83'
+cve: ~
+ghsa: GHSA-69fx-fc4h-wm83
+branches:
+    11.4.x:
+        versions: ['>=11.4.4', '<11.4.5']
+        time: 2026-12-05 16:07:25
+    11.5.x:
+        versions: ['>=11.5.1', '<11.5.2']
+        time: 2026-12-05 16:34:41
+reference: 'composer://spomky-labs/otphp'

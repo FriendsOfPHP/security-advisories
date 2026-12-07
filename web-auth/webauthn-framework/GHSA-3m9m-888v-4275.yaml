@@ -1,0 +1,9 @@
+title: 'x5c sent as a CBOR map bypasses attestation chain validation'
+link: 'https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3m9m-888v-4275'
+cve: ~
+ghsa: GHSA-3m9m-888v-4275
+branches:
+    5.3.x:
+        versions: ['>=5.3.14', '<5.3.18']
+        time: 2026-12-04 09:04:46
+reference: 'composer://web-auth/webauthn-framework'

@@ -1,0 +1,9 @@
+title: 'Multi-dimensional array tags (40, 1040) let a few kilobytes exhaust memory, inside decode() through a map key'
+link: 'https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-38w6-mw8w-m6fx'
+cve: ~
+ghsa: GHSA-38w6-mw8w-m6fx
+branches:
+    3.4.x:
+        versions: ['>=3.4.0', '<3.4.3']
+        time: 2026-12-05 22:23:28
+reference: 'composer://spomky-labs/cbor-php'
