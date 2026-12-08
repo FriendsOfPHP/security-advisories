@@ -119,6 +119,13 @@ final class Validate extends Command
             try {
                 $data = $this->parser->parse(file_get_contents($file));
 
+                if (!is_array($data)) {
+                    $messages[$path][] = 'YAML must contain a mapping of advisory fields.';
+                    $progress->advance();
+
+                    continue;
+                }
+
                 // validate first level keys
                 if ($keys = array_diff(array_keys($data), array('reference', 'branches', 'title', 'link', 'cve', 'ghsa', 'composer-repository'))) {
                     foreach ($keys as $key) {
@@ -188,6 +195,11 @@ final class Validate extends Command
                 $upperBoundWithoutLowerBound = null;
 
                 foreach ($data['branches'] as $name => $branch) {
+                    if (!is_array($branch)) {
+                        $messages[$path][] = sprintf('Branch "%s" must be a mapping with "time" and "versions" keys.', $name);
+                        continue;
+                    }
+
                     if ($keys = array_diff(array_keys($branch), array('time', 'versions'))) {
                         foreach ($keys as $key) {
                             $messages[$path][] = sprintf('Key "%s" is not supported for branch "%s".', $key, $name);
@@ -214,6 +226,11 @@ final class Validate extends Command
                         $upperBound = null;
                         $hasMin = false;
                         foreach ($branch['versions'] as $version) {
+                            if (!is_string($version)) {
+                                $messages[$path][] = sprintf('Version constraints must be strings for branch "%s".', $name);
+                                continue;
+                            }
+
                             if (!$isAcceptableVersionConstraint($version)) {
                                 $messages[$path][] = sprintf('Version constraint "%s" is not in an acceptable format.', $version);
                             }
