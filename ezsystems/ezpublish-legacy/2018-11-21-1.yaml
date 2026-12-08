@@ -1,5 +1,5 @@
 title:     EZSA-2018-009 Do not interpret PHP/PHAR uploads
-link:      http://share.ez.no/community-project/security-advisories/ezsa-2018-009-do-not-interpret-php-phar-uploads
+link:      https://share.ez.no/community-project/security-advisories/ezsa-2018-009-do-not-interpret-php-phar-uploads
 reference: composer://ezsystems/ezpublish-legacy
 branches:
     2018.09.x:

@@ -1,5 +1,5 @@
 title:     EZSA-2018-005 Passwordless login for LDAP users
-link:      http://share.ez.no/community-project/security-advisories/ezsa-2018-005-passwordless-login-for-ldap-users
+link:      https://share.ez.no/community-project/security-advisories/ezsa-2018-005-passwordless-login-for-ldap-users
 reference: composer://ezsystems/ezpublish-legacy
 branches:
     2018.09.x:
