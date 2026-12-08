@@ -1,0 +1,8 @@
+title:     Cross-site scripting via non-image href values
+link:      https://github.com/contao-components/colorbox/security/advisories/GHSA-9v7q-hcmj-763m
+ghsa:      GHSA-9v7q-hcmj-763m
+branches:
+    main:
+        time:     2026-12-08 11:46:36
+        versions: ['>=1.0.0', '<1.6.4.6']
+reference: composer://contao-components/colorbox
