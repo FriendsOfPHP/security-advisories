@@ -1,0 +1,9 @@
+title:     "Shared normalisation deletes /*...*/ content, allowing a systematic parameter-level WAF bypass"
+link:      https://github.com/Rhyru9/Waffle/security/advisories/GHSA-9jq6-c4jj-qxj2
+cve:       ~
+ghsa:      GHSA-9jq6-c4jj-qxj2
+branches:
+    0.x:
+        time:     2026-12-08 07:19:59
+        versions: ['<0.2.1']
+reference: composer://rhyru9/waffle
