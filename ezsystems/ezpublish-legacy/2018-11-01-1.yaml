@@ -1,5 +1,5 @@
 title:     EZSA-2018-006 XSS vulnerability in 'disabled module' error template
-link:      http://share.ez.no/community-project/security-advisories/ezsa-2018-006-xss-vulnerability-in-disabled-module-error-template
+link:      https://share.ez.no/community-project/security-advisories/ezsa-2018-006-xss-vulnerability-in-disabled-module-error-template
 reference: composer://ezsystems/ezpublish-legacy
 branches:
     2018.09.x:

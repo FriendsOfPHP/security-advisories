@@ -1,5 +1,5 @@
 title:     EZSA-2018-007 User data disclosure
-link:      http://share.ez.no/community-project/security-advisories/ezsa-2018-007-user-data-disclosure
+link:      https://share.ez.no/community-project/security-advisories/ezsa-2018-007-user-data-disclosure
 reference: composer://ezsystems/repository-forms
 branches:
     2.3.x:

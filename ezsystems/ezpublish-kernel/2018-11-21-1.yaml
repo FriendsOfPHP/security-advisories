@@ -1,5 +1,5 @@
 title:     EZSA-2018-008 REST API returns list of all SiteAccesses
-link:      http://share.ez.no/community-project/security-advisories/ezsa-2018-008-rest-api-returns-list-of-all-siteaccesses
+link:      https://share.ez.no/community-project/security-advisories/ezsa-2018-008-rest-api-returns-list-of-all-siteaccesses
 reference: composer://ezsystems/ezpublish-kernel
 branches:
     7.3.x:
