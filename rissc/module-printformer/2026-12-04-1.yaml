@@ -1,0 +1,9 @@
+title:     Multiple vulnerabilities including SQL injection, unauthenticated callbacks and IDOR
+link:      https://github.com/risscsolutions/printformer-magento-2/security/advisories/GHSA-q2xr-656r-8846
+ghsa:      GHSA-q2xr-656r-8846
+reference: composer://rissc/module-printformer
+composer-repository: false
+branches:
+    master:
+        time:     2026-12-04 08:46:44
+        versions: ['<101.7.8']
