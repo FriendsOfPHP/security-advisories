@@ -262,6 +262,10 @@ final class Validate extends Command
                     $messages[$path][] = sprintf('The filename should be %s.yaml.', $data['cve']);
                 }
 
+                if (!isset($data['cve']) && preg_match('/^CVE-\d{4}-\d+$/', $file->getBasename('.yaml'))) {
+                    $messages[$path][] = '"cve" must be set when the filename is a CVE identifier.';
+                }
+
             } catch (ParseException $e) {
                 $messages[$path][] = sprintf('YAML is not valid (%s).', $e->getMessage());
             }
