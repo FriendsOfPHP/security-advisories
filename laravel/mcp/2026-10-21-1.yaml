@@ -1,0 +1,12 @@
+title:     'SSRF and credential exposure in MCP client OAuth discovery'
+link:      https://github.com/laravel/mcp/security/advisories/GHSA-m25c-38v7-94p8
+cve:       ~
+ghsa: GHSA-m25c-38v7-94p8
+branches:
+  "0.x":
+    time:     2026-10-21 12:47:58
+    versions: ['>=0.8.0', '<0.9.7']
+  "1.x":
+    time:     2026-10-20 15:47:29
+    versions: ['>=1.0.0-beta1', '<1.1.0']
+reference: composer://laravel/mcp
