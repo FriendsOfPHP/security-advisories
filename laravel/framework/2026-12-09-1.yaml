@@ -1,0 +1,12 @@
+title:     'Unescaped Vite asset tag attributes with trusted X-Forwarded-Prefix allow HTML injection in framework'
+link:      https://github.com/laravel/framework/security/advisories/GHSA-ghf7-h74p-xxrm
+cve:       ~
+ghsa: GHSA-ghf7-h74p-xxrm
+branches:
+  "12.x":
+    time:     2026-12-08 15:37:37
+    versions: ['<12.76.0']
+  "13.x":
+    time:     2026-12-08 15:35:01
+    versions: ['>=13.0.0', '<13.46.0']
+reference: composer://laravel/framework

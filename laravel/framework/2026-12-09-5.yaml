@@ -1,0 +1,12 @@
+title:     'Open redirect bypass in RedirectResponse::enforceSameOrigin() via backslash URL parser mismatch'
+link:      https://github.com/laravel/framework/security/advisories/GHSA-fm9p-5jp3-v552
+cve:       ~
+ghsa: GHSA-fm9p-5jp3-v552
+branches:
+  "12.x":
+    time:     2026-12-08 15:37:37
+    versions: ['<12.76.0']
+  "13.x":
+    time:     2026-12-08 15:35:01
+    versions: ['>=13.0.0', '<13.46.0']
+reference: composer://laravel/framework

@@ -1,0 +1,12 @@
+title:     'Memory exhaustion in validation message formatting via placeholders in wildcard array keys'
+link:      https://github.com/laravel/framework/security/advisories/GHSA-95r9-r7qm-3h5q
+cve:       ~
+ghsa: GHSA-95r9-r7qm-3h5q
+branches:
+  "12.x":
+    time:     2026-12-08 15:37:37
+    versions: ['<12.76.0']
+  "13.x":
+    time:     2026-12-08 15:35:01
+    versions: ['>=13.0.0', '<13.46.0']
+reference: composer://laravel/framework

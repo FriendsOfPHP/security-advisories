@@ -1,0 +1,12 @@
+title:     'TrustProxies accepts non-path X-Forwarded-Prefix values, allowing generated URLs and password reset links to point to another host'
+link:      https://github.com/laravel/framework/security/advisories/GHSA-mgcq-m6gm-6rf9
+cve:       ~
+ghsa: GHSA-mgcq-m6gm-6rf9
+branches:
+  "12.x":
+    time:     2026-12-08 15:37:37
+    versions: ['<12.76.0']
+  "13.x":
+    time:     2026-12-08 15:35:01
+    versions: ['>=13.0.0', '<13.46.0']
+reference: composer://laravel/framework

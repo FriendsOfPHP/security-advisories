@@ -1,0 +1,12 @@
+title:     'Denial of Service using the `distinct` validation rule'
+link:      https://github.com/laravel/framework/security/advisories/GHSA-jrc9-gpx2-4p3r
+cve:       ~
+ghsa: GHSA-jrc9-gpx2-4p3r
+branches:
+  "12.x":
+    time:     2026-12-01 17:13:16
+    versions: ['<12.75.0']
+  "13.x":
+    time:     2026-12-01 17:12:18
+    versions: ['>=13.0.0', '<13.45.0']
+reference: composer://laravel/framework
