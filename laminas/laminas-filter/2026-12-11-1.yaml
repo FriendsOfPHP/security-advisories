@@ -1,0 +1,21 @@
+title:     'DecompressArchive extracts tar symlinks by default'
+link:      https://github.com/laminas/laminas-filter/security/advisories/GHSA-322h-373j-vqfm
+cve:       ~
+ghsa: GHSA-322h-373j-vqfm
+branches:
+  "2.42.x":
+    time:     2026-12-11 16:43:30
+    versions: ['<2.42.1']
+  "2.43.x":
+    time:     2026-12-11 16:44:28
+    versions: ['>=2.43.0', '<2.43.1']
+  "3.3.x":
+    time:     2026-12-11 14:42:35
+    versions: ['>=3.0.0', '<3.3.1']
+  "3.4.x":
+    time:     2026-12-11 14:44:41
+    versions: ['>=3.4.0', '<3.4.1']
+  "3.5.x":
+    time:     2026-12-11 14:45:45
+    versions: ['>=3.5.0', '<3.5.1']
+reference: composer://laminas/laminas-filter
