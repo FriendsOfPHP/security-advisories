@@ -1,0 +1,8 @@
+title:     "Wildcard validation may include unvalidated data in getValidated() (see GHSA-c588-m3r4-fr4j)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-c588-m3r4-fr4j
+ghsa: GHSA-c588-m3r4-fr4j
+branches:
+    master:
+        time:     2026-12-06 17:06:16
+        versions: ['>=4.4.0', '<4.7.7']
+reference: composer://codeigniter4/framework

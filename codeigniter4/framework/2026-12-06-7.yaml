@@ -1,0 +1,8 @@
+title:     "SMTP command injection via CR/LF in recipient addresses (see GHSA-pvrx-9g2r-72cc)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-pvrx-9g2r-72cc
+ghsa: GHSA-pvrx-9g2r-72cc
+branches:
+    master:
+        time:     2026-12-06 16:44:52
+        versions: ['<4.7.7']
+reference: composer://codeigniter4/framework

@@ -1,0 +1,8 @@
+title:     "SQL injection in deleteBatch() through an inline-escaped WHERE value (see GHSA-844g-vp44-q5q7)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-844g-vp44-q5q7
+ghsa: GHSA-844g-vp44-q5q7
+branches:
+    master:
+        time:     2026-12-06 16:57:39
+        versions: ['>=4.3.0', '<4.7.7']
+reference: composer://codeigniter4/framework

@@ -1,0 +1,8 @@
+title:     "SQL injection via positional bind placeholders in backslash-escaped string literals (see GHSA-fwrw-3m6c-cwjh)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-fwrw-3m6c-cwjh
+ghsa: GHSA-fwrw-3m6c-cwjh
+branches:
+    master:
+        time:     2026-12-06 17:21:33
+        versions: ['<4.7.7']
+reference: composer://codeigniter4/framework

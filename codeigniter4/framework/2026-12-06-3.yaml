@@ -1,0 +1,8 @@
+title:     "Cross-site scripting in auto_link() via unsafe URL schemes and attribute injection (see GHSA-v2qp-3j3v-5gm5)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-v2qp-3j3v-5gm5
+ghsa: GHSA-v2qp-3j3v-5gm5
+branches:
+    master:
+        time:     2026-12-06 14:07:34
+        versions: ['<4.7.7']
+reference: composer://codeigniter4/framework

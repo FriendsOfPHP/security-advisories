@@ -1,0 +1,8 @@
+title:     "Quadratic backtracking in numeric and decimal validation rules can cause denial of service (see GHSA-xvgh-pg9q-6xg7)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-xvgh-pg9q-6xg7
+ghsa: GHSA-xvgh-pg9q-6xg7
+branches:
+    master:
+        time:     2026-12-06 17:27:33
+        versions: ['<4.7.7']
+reference: composer://codeigniter4/framework
