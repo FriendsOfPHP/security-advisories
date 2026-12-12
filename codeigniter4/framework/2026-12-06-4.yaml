@@ -1,0 +1,8 @@
+title:     "Client IP spoofing via X-Forwarded-For behind trusted proxies (see GHSA-q5rv-ww9h-ff7h)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-q5rv-ww9h-ff7h
+ghsa: GHSA-q5rv-ww9h-ff7h
+branches:
+    master:
+        time:     2026-12-06 14:32:23
+        versions: ['<4.7.7']
+reference: composer://codeigniter4/framework

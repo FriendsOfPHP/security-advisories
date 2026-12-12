@@ -1,0 +1,8 @@
+title:     "Unauthenticated session forgery through a race in the file session handler (see GHSA-364h-j8x6-x34x)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-364h-j8x6-x34x
+ghsa: GHSA-364h-j8x6-x34x
+branches:
+    master:
+        time:     2026-12-06 14:54:57
+        versions: ['<4.7.7']
+reference: composer://codeigniter4/framework

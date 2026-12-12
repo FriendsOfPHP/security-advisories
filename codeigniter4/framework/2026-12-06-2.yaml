@@ -1,0 +1,8 @@
+title:     "View Parser escaping context leak allows cross-site scripting (XSS) (see GHSA-5pj5-5pv5-6237)"
+link:      https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-5pj5-5pv5-6237
+ghsa: GHSA-5pj5-5pv5-6237
+branches:
+    master:
+        time:     2026-12-06 13:49:21
+        versions: ['<4.7.7']
+reference: composer://codeigniter4/framework
