@@ -1,0 +1,14 @@
+title:     Stored Cross-Site Scripting in map popups
+link:      https://github.com/kanow/operations/security/advisories/GHSA-vf2w-rg8f-3ffq
+ghsa:      GHSA-vf2w-rg8f-3ffq
+branches:
+    6.0.x:
+        time:     2026-11-29 12:51:45
+        versions: ['>=3.0.0', '<6.0.1']
+    8.0.x:
+        time:     2026-11-29 12:51:45
+        versions: ['>=7.0.0', '<8.0.6']
+    8.2.x:
+        time:     2026-11-29 12:51:30
+        versions: ['>=8.1.0', '<8.2.1']
+reference: composer://kanow/operations
