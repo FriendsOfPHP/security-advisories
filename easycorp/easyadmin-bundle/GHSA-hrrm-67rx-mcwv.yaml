@@ -1,0 +1,8 @@
+title:     Dashboard routes match placeholder values excluded by their requirements
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-hrrm-67rx-mcwv
+ghsa: GHSA-hrrm-67rx-mcwv
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

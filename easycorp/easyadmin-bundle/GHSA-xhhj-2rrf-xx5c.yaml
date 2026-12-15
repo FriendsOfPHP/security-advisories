@@ -1,0 +1,8 @@
+title:     Expanded ChoiceField labels are not escaped when using escapeHtml()
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-xhhj-2rrf-xx5c
+ghsa: GHSA-xhhj-2rrf-xx5c
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

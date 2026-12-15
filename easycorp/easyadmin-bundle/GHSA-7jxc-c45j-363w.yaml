@@ -1,0 +1,8 @@
+title:     Crafted links can change where the URLs of a backend page point to
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-7jxc-c45j-363w
+ghsa: GHSA-7jxc-c45j-363w
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

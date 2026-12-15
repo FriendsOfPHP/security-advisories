@@ -1,0 +1,8 @@
+title:     Search and filters use restricted fields that are not configured for the index page
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-5gf3-4xf8-c4gv
+ghsa: GHSA-5gf3-4xf8-c4gv
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

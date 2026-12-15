@@ -1,0 +1,8 @@
+title:     Search queries with thousands of terms can exhaust the server resources
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3rf5-v82h-xgqv
+ghsa: GHSA-3rf5-v82h-xgqv
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle
