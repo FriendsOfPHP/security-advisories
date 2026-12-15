@@ -1,0 +1,8 @@
+title:     Permissions of linkToRoute() actions are not checked on other routes of the same method
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-6f79-wg5c-74vr
+ghsa: GHSA-6f79-wg5c-74vr
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.10.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

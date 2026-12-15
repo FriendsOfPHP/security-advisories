@@ -1,0 +1,8 @@
+title:     Placeholders of admin URLs replace the parameters of routeName routes after checking access_control
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-w7f5-c3qg-37r8
+ghsa: GHSA-w7f5-c3qg-37r8
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.5.1', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

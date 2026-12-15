@@ -1,0 +1,8 @@
+title:     Search, sort and filters use restricted properties that have another field without permission
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-qgg8-6wx2-m7vw
+ghsa: GHSA-qgg8-6wx2-m7vw
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

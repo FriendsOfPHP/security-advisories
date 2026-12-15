@@ -1,0 +1,8 @@
+title:     Uploaded images can be stored with a .php extension when the file name pattern ends in [name]
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-cvr9-v475-4f6g
+ghsa: GHSA-cvr9-v475-4f6g
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

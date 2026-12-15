@@ -1,0 +1,8 @@
+title:     Custom actions can run on entities denied by setEntityPermission()
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3cr4-466w-9j8g
+ghsa: GHSA-3cr4-466w-9j8g
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.10.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

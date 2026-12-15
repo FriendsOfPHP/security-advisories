@@ -1,0 +1,8 @@
+title:     FileField can store HTML files when setFileConstraints() only allows other extensions
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-f535-mffv-3hgr
+ghsa: GHSA-f535-mffv-3hgr
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.0.5', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

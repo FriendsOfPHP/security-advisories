@@ -1,0 +1,8 @@
+title:     Removed custom actions lose the restrictions of setPermission() and disable()
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-hv2m-4qpv-pj6g
+ghsa: GHSA-hv2m-4qpv-pj6g
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.10.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle

@@ -1,0 +1,8 @@
+title:     Custom action permissions are checked on the wrong entity when the route also defines {id}
+link:      https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-2jh6-r7qp-8fg4
+ghsa: GHSA-2jh6-r7qp-8fg4
+branches:
+    5.x:
+        time:     2026-12-15 07:49:04
+        versions: ['>=5.10.0', '<5.11.2']
+reference: composer://easycorp/easyadmin-bundle
