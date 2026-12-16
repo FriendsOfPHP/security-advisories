@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: Advanced Admin Permissions'
+link:      https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#aap-scope-child-records
+cve:       ~
+branches:
+    1.x:
+        time:     2026-12-11 08:41:12
+        versions: ['>=0.1.0', '<2.0.0']
+reference: composer://hyva-themes/commerce-module-advanced-admin-permissions
+composer-repository: false
