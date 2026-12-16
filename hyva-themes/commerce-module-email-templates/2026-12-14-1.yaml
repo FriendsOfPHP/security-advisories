@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: Email & Newsletter Templates'
+link:      https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#email-templates-preview-order-disclosure
+cve:       ~
+branches:
+    1.0.x:
+        time:     2026-12-14 10:33:19
+        versions: ['>=1.0.0', '<1.0.2']
+reference: composer://hyva-themes/commerce-module-email-templates
+composer-repository: false
