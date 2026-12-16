@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: B2B Checkout'
+link:      https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#b2b-checkout-purchase-order-approval
+cve:       ~
+branches:
+    1.1.x:
+        time:     2026-12-11 10:56:42
+        versions: ['>=0.1.2', '<1.1.1']
+reference: composer://hyva-themes/magento2-ee-hyva-enterprise-checkout-b2b
+composer-repository: false
