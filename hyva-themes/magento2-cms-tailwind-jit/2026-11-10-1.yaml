@@ -1,0 +1,9 @@
+title:     'Hyva November 2026 Security Release: CMS Tailwind JIT'
+link:      https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-via-the-tailwind-jit-compiler-iframe
+cve:       ~
+branches:
+    2.0.x:
+        time:     2026-11-10 12:17:58
+        versions: ['>=1.0.0', '<2.0.5']
+reference: composer://hyva-themes/magento2-cms-tailwind-jit
+composer-repository: false
