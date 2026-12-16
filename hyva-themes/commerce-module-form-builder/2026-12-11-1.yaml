@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: Form Builder'
+link:      https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#form-builder-css-publish-bypass
+cve:       ~
+branches:
+    1.0.x:
+        time:     2026-12-10 15:48:33
+        versions: ['>=0.1.0', '<1.0.3']
+reference: composer://hyva-themes/commerce-module-form-builder
+composer-repository: false
