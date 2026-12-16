@@ -1,0 +1,9 @@
+title:     'Hyva July 2026 Security Release: Hyva Checkout CSP'
+link:      https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#payment-method-availability-bypass
+cve:       ~
+branches:
+    1.1.29:
+        time:     2026-07-13 10:34:28
+        versions: ['>=1.1.29', '<1.1.29.1']
+reference: composer://hyva-themes/magento2-hyva-checkout-csp
+composer-repository: false
