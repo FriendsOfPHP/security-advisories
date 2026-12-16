@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: Catalog Event'
+link:      https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#catalog-event-sale-window
+cve:       ~
+branches:
+    1.0.x:
+        time:     2026-12-11 10:55:47
+        versions: ['>=1.0.0', '<1.0.4']
+reference: composer://hyva-themes/magento2-ee-magento-catalog-event
+composer-repository: false

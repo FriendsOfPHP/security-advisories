@@ -1,0 +1,10 @@
+title:     'Hyva December 2026 Security Release: Order Cancellation Web API'
+link:      https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#unvalidated-cancellation-reason-stored-as-an-order-comment
+cve:       ~
+ghsa:      GHSA-8j65-vw9g-8pxq
+branches:
+    1.x:
+        time:     2026-12-11 10:49:23
+        versions: ['>=1.0.0', '<1.0.2']
+reference: composer://hyva-themes/magento2-order-cancellation-webapi
+composer-repository: false

@@ -1,0 +1,9 @@
+title:     'Hyva May 2023 Security Release: Hyva Checkout'
+link:      https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#bypass-of-required-form-fields
+cve:       ~
+branches:
+    1.0.x:
+        time:     2023-05-02 09:40:08
+        versions: ['>=1.0.0', '<1.0.1']
+reference: composer://hyva-themes/magento2-hyva-checkout
+composer-repository: false

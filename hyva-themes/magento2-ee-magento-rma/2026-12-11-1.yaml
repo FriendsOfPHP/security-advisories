@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: RMA'
+link:      https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#rma-returns-list-ownership
+cve:       ~
+branches:
+    1.0.x:
+        time:     2026-12-11 10:55:27
+        versions: ['>=0.2.0', '<1.0.1']
+reference: composer://hyva-themes/magento2-ee-magento-rma
+composer-repository: false

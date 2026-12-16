@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: Menu Builder'
+link:      https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#menu-builder-save-permission-publish-bypass
+cve:       ~
+branches:
+    1.1.x:
+        time:     2026-12-10 15:49:01
+        versions: ['>=0.1.0', '<1.1.2']
+reference: composer://hyva-themes/commerce-module-menu-builder
+composer-repository: false

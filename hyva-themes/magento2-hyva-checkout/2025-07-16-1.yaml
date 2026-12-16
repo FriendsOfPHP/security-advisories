@@ -1,0 +1,9 @@
+title:     'Hyva July 2025 Security Release: Hyva Checkout'
+link:      https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#conditional-customer-session-id-regeneration
+cve:       ~
+branches:
+    1.3.x:
+        time:     2025-07-16 12:21:03
+        versions: ['>=1.0.0', '<1.3.4']
+reference: composer://hyva-themes/magento2-hyva-checkout
+composer-repository: false

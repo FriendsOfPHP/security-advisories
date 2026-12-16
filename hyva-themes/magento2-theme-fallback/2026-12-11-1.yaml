@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: Theme Fallback'
+link:      https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#fallback-theme-applied-through-the-query-string
+cve:       ~
+branches:
+    1.0.x:
+        time:     2026-12-11 09:52:00
+        versions: ['>=1.0.0', '<1.0.5']
+reference: composer://hyva-themes/magento2-theme-fallback
+composer-repository: false

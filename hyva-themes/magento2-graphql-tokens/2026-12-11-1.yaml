@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: GraphQL Tokens'
+link:      https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#customer-api-token-remained-valid-after-logout
+cve:       ~
+ghsa:      GHSA-mp9r-64mp-9xxx
+branches:
+    1.x:
+        time:     2026-12-11 11:01:41
+        versions: ['>=1.0.0', '<1.0.5']
+reference: composer://hyva-themes/magento2-graphql-tokens

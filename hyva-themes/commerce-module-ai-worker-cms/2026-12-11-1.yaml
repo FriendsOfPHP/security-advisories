@@ -1,0 +1,9 @@
+title:     'Hyva December 2026 Security Release: AI Worker CMS'
+link:      https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#ai-worker-cms-content-permissions
+cve:       ~
+branches:
+    1.0.x:
+        time:     2026-12-11 10:53:27
+        versions: ['>=1.0.0', '<1.0.1']
+reference: composer://hyva-themes/commerce-module-ai-worker-cms
+composer-repository: false

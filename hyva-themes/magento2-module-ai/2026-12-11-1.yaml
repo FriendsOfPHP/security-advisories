@@ -1,0 +1,10 @@
+title:     'Hyva December 2026 Security Release: AI Module'
+link:      https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#missing-authorisation-on-the-generic-ai-endpoint
+cve:       ~
+ghsa:      GHSA-qj26-p332-j243
+branches:
+    1.x:
+        time:     2026-12-11 10:48:55
+        versions: ['>=1.0.0', '<1.3.2']
+reference: composer://hyva-themes/magento2-module-ai
+composer-repository: false

@@ -1,0 +1,18 @@
+title:     'Hyva December 2026 Security Release: Hyva CMS'
+link:      https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#cms-preview-xss-directive-injection
+cve:       ~
+branches:
+    1.0.x:
+        time:     2026-12-11 10:35:06
+        versions: ['>=0.1.0', '<1.0.3']
+    1.1.x:
+        time:     2026-12-11 10:35:35
+        versions: ['>=1.1.0', '<1.1.3']
+    1.2.x:
+        time:     2026-12-10 15:54:46
+        versions: ['>=1.2.0', '<1.2.5']
+    1.3.x:
+        time:     2026-12-10 15:48:03
+        versions: ['>=1.3.0', '<1.3.5']
+reference: composer://hyva-themes/commerce-module-cms
+composer-repository: false
