@@ -1,0 +1,9 @@
+title:     'Hyva January 2025 Security Release: Hyva Checkout'
+link:      https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#sensitive-details-exposure-in-url-on-guest-login
+cve:       ~
+branches:
+    1.1.x:
+        time:     2025-01-23 14:15:11
+        versions: ['>=1.0.0', '<1.1.28']
+reference: composer://hyva-themes/magento2-hyva-checkout
+composer-repository: false
