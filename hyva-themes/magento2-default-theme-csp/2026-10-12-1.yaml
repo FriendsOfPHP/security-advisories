@@ -1,0 +1,15 @@
+title:     'Hyva October 2026 Security Release: Default Theme CSP'
+link:      https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-msrp-price-and-popup-templates
+cve:       ~
+branches:
+    1.3.x:
+        time:     2026-10-12 08:57:34
+        versions: ['>=1.3.6', '<1.3.23']
+    1.4.x:
+        time:     2026-10-12 10:00:55
+        versions: ['>=1.4.0', '<1.4.11']
+    1.5.x:
+        time:     2026-10-12 14:43:07
+        versions: ['>=1.5.0', '<1.5.3']
+reference: composer://hyva-themes/magento2-default-theme-csp
+composer-repository: false
