@@ -1,0 +1,12 @@
+title: 'IP allowlist for the Neos backend can be bypassed'
+link: 'https://github.com/jvm-tech/JvMTECH.NeosHardening/security/advisories/GHSA-v9mq-4wx7-gr7v'
+ghsa: 'GHSA-v9mq-4wx7-gr7v'
+cve: ~
+branches:
+    '1.x':
+        time: '2026-12-07 12:52:29'
+        versions: ['<1.4.0']
+    '2.x':
+        time: '2026-12-07 12:52:29'
+        versions: ['>=2.0.0', '<2.2.0']
+reference: 'composer://jvmtech/neos-hardening'
