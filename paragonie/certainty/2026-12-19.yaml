@@ -1,0 +1,15 @@
+title:     Unsigned manifest metadata permits validator substitution and CA bundle rollback
+link:      https://github.com/paragonie/certainty/security/advisories/GHSA-p4xc-2r8j-mqmc
+cve:       ~
+ghsa:      GHSA-p4xc-2r8j-mqmc
+branches:
+    1.x:
+        time:     ~
+        versions: ['>=1.0.0', '<2.0.0']
+    2.x:
+        time:     2026-12-19 11:40:04
+        versions: ['>=2.0.0', '<2.10.0']
+    3.x:
+        time:     2026-12-19 10:25:46
+        versions: ['>=3.0.0', '<3.3.0']
+reference: composer://paragonie/certainty
