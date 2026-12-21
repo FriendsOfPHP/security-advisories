@@ -1,0 +1,9 @@
+title:     Credentials under dotted names or inside JSON-string fields stored in cleartext in the threat log
+link:      https://github.com/jay123anta/laravel-threat-detection/security/advisories/GHSA-r3jf-fh9p-qw8h
+cve:       ~
+ghsa: GHSA-r3jf-fh9p-qw8h
+branches:
+    1.x:
+        time:     2026-12-21 15:38:25
+        versions: ['<1.9.1']
+reference: composer://jayanta/laravel-threat-detection
