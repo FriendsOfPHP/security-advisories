@@ -1,0 +1,9 @@
+title: 'CompilerRuntime local code execution via shared default cache directory'
+link: 'https://github.com/jmespath/jmespath.php/security/advisories/GHSA-c9fr-hwjh-j52m'
+cve: ~
+ghsa: GHSA-c9fr-hwjh-j52m
+branches:
+    master:
+        versions: ['<2.9.4']
+        time: 2026-11-17 01:51:45
+reference: 'composer://mtdowling/jmespath.php'
