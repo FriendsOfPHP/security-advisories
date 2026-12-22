@@ -1,0 +1,13 @@
+title:     Response header lines misread as separate headers
+link:      https://github.com/guzzle/guzzle/security/advisories/GHSA-q8xj-qg45-4pvq
+cve:       ~
+ghsa: GHSA-q8xj-qg45-4pvq
+branches:
+    '8.6':
+        time:     2026-12-07 03:06:47
+        versions: ['>=8.0.0', '<8.6.4']
+    '7.17':
+        time:     2026-12-07 03:06:33
+        versions: ['<7.17.4']
+
+reference: composer://guzzlehttp/guzzle
