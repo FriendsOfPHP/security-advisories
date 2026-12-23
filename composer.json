@@ -15,6 +15,6 @@
         }
     ],
     "scripts": {
-        "check": "php -d memory_limit=-1 validator.php"
+        "check": "php validator.php"
     }
 }
