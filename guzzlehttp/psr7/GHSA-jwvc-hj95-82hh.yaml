@@ -1,0 +1,10 @@
+title:     Host confusion via incomplete bracketed host validation
+link:      https://github.com/guzzle/psr7/security/advisories/GHSA-jwvc-hj95-82hh
+cve:       ~
+ghsa: GHSA-jwvc-hj95-82hh
+branches:
+    '2.13':
+        time:     2026-11-17 16:15:51
+        versions: ['<2.13.4']
+
+reference: composer://guzzlehttp/psr7

@@ -1,0 +1,13 @@
+title:     Proxy request header used as the HTTP proxy on CLI application servers
+link:      https://github.com/guzzle/guzzle/security/advisories/GHSA-jxpx-53gf-mvvw
+cve:       ~
+ghsa: GHSA-jxpx-53gf-mvvw
+branches:
+    '8.8':
+        time:     2026-12-17 00:46:46
+        versions: ['>=8.0.0', '<8.8.1']
+    '7.19':
+        time:     2026-12-17 00:46:39
+        versions: ['>=7.0.0', '<7.19.1']
+
+reference: composer://guzzlehttp/guzzle
