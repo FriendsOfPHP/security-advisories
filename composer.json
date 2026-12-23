@@ -13,5 +13,8 @@
             "name": "Fabien Potencier",
             "email": "fabien.potencier@gmail.com"
         }
-    ]
+    ],
+    "scripts": {
+        "check": "php -d memory_limit=-1 validator.php"
+    }
 }
