@@ -1,6 +1,7 @@
 title: 'Callbacks in the shipping configuration can call any PHP function'
-link: 'https://github.com/owebia/magento2-module-shared-php-config/commit/13f71b8aa383f1c1c996a5d332d309942ef30a41'
+link: 'https://github.com/owebia/magento2-module-shared-php-config/security/advisories/GHSA-p758-j7pp-9335'
 cve: ~
+ghsa: GHSA-p758-j7pp-9335
 branches:
     '6.x':
         time: '2026-11-26 08:48:13'
