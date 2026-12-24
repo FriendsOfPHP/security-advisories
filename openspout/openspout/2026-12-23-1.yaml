@@ -1,0 +1,14 @@
+title:     'ODS and XLSX readers: unbounded attributes in a crafted file cause memory exhaustion (DoS)'
+link:      https://github.com/openspout/openspout/security/advisories/GHSA-84qc-g7hh-cwgg
+ghsa:      GHSA-84qc-g7hh-cwgg
+reference: composer://openspout/openspout
+branches:
+    3.x:
+        time:     ~
+        versions: ['>=3.4.0', '<4.0.0']
+    4.x:
+        time:     2026-12-24 13:38:01
+        versions: ['>=4.0.0', '<4.33.1']
+    5.x:
+        time:     2026-12-23 06:36:47
+        versions: ['>=5.0.0', '<5.16.1']
