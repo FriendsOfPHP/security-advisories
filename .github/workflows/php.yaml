@@ -24,4 +24,4 @@ jobs:
       run: composer install --prefer-dist --no-progress
 
     - name: Run tests
-      run: php -d memory_limit=-1 validator.php
+      run: composer check
