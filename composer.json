@@ -4,6 +4,7 @@
     "require-dev": {
         "php": ">=8.1",
         "composer/composer": "^2.5",
+        "phpstan/phpstan": "^2.1",
         "symfony/console": "^6.2",
         "symfony/yaml": "^6.2"
     },
@@ -15,6 +16,7 @@
         }
     ],
     "scripts": {
-        "check": "php validator.php"
+        "check": "php validator.php",
+        "phpstan": "phpstan analyse"
     }
 }

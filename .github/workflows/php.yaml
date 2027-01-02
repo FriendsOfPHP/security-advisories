@@ -25,3 +25,6 @@ jobs:
 
     - name: Run tests
       run: composer check
+
+    - name: Run PHPStan
+      run: composer phpstan -- --no-progress
